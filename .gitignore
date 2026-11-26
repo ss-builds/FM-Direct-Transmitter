@@ -6,6 +6,7 @@ Project Logs/
 Project Logs for DigitalInterface_FM/
 Project Logs for FM Transmitter/
 Project Logs for RFInterface_FM/
+Project Outputs for DigitalInterface_FM/
 
 # Altium temporary and output files
 *.PcbDoc.htm
@@ -18,6 +19,7 @@ Project Logs for RFInterface_FM/
 *.LOG
 *.PcbDoc.htm
 *.SchDoc.htm
+*.gbr
 
 # Altium backup files
 *.PrjPcbStructure
